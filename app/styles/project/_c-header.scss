@@ -41,7 +41,8 @@
   line-height: 4.2rem;
   margin-left: $au-unit-small;
   overflow: visible;
-  background-color: var(--brand-color);
+  background-color: var(--au-brand-color);
+  color: var(--au-brand-text);
 
   &:after {
     content: "";
@@ -52,8 +53,7 @@
     height: 0;
     border-top: 0 solid transparent;
     border-bottom: 43px solid transparent;
-    border-right: 13.5px solid var(--au-yellow-300);
-    border-right: 13.5px solid var(--brand-color);
+    border-right: 13.5px solid var(--au-brand-color);
     transition: border-color 0.2s ease-in-out;
   }
 
@@ -62,19 +62,11 @@
     height: 1.4em;
   }
 
-  &,
-  &:visited {
-    background-color: var(--au-yellow-300);
-    background-color: var(--brand-color);
-    // color: var(--au-gray-900);
-  }
-
+  &:active,
   &:hover,
   &:focus {
-    // color: var(--au-gray-900);
     text-decoration: underline;
-    background-color: var(--au-yellow-300);
-    background-color: var(--brand-color);
+    background-color: var(--au-brand-color);
   }
 }
 

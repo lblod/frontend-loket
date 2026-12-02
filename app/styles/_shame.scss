@@ -357,8 +357,6 @@ ul.u-list {
 // NEW LOKET STYLE HACKS
 
 .au-c-main-header .au-c-brand__logo {
-  // background-color: var(--au-yellow-300);
-
   &:after {
     display: none;
   }
@@ -481,7 +479,7 @@ ul.u-list {
 
 .c-search-icon-container {
   height: 100%;
-  background-color: var(--brand-color);
+  background-color: var(--au-brand-color);
   width: 35px;
   height: 35px;
   display: flex;
