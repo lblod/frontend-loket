@@ -11,8 +11,8 @@
   flex-direction: column;
   justify-content: center;
   padding: 4rem 1rem;
-  background-color: var(--brand-color);
-  color: white;
+  background-color: var(--au-brand-color);
+  color: var(--au-brand-text);
 
   &::after {
     --slope-width: 100px;
@@ -22,7 +22,7 @@
     right: calc(-1 * var(--slope-width));
     width: var(--slope-width);
     height: 100%;
-    background: var(--brand-color);
+    background: var(--au-brand-color);
 
     clip-path: polygon(0 0, 0 0, 100% 100%, 0 100%);
   }
